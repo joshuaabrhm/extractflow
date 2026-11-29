@@ -1,5 +1,73 @@
-# ExtractFlow 0.3
-Back up your existing extension folder. Replace its files with these files and reload in chrome://extensions to retain the extension ID and saved workspaces. Alternatively load this folder unpacked as a separate extension (separate storage). Refresh the target page, open the toolbar icon, grant site access if needed, then Smart scan tables. Choose a table, edit cells, select columns, clean, or run commands. Export current preview directly or save to workspace and export saved records. Reset restores the original preview. Preview edits are not persistent until saved. Commands are local rules, not an LLM. Supported: top N by COLUMN; sort by COLUMN asc/desc; filter COLUMN contains/equals VALUE; filter COLUMN >/< />=/<= NUMBER. XLSX uses inline strings and numeric cells for simple numbers; percentages remain text. Complex merged tables, frames, virtual lists, and non-HTML tables may not extract correctly. Scan limited to 60 tables and 5001 rows per table. Excel cell text limited to 32767 characters. Browser integration has not been tested here. Run node test.cjs for core tests. No external dependencies or API keys.
+# ExtractFlow
 
-## 1.0 Beta
-Includes toolbar branding, styled Excel headers, automatic column widths, numeric percentages, thousands separators, frozen headers and filters. Smart commands are local rules, not generative AI. Browser integration and store review remain pending. Test on ordinary HTTP(S) pages; complex tables and frames may not work. Back up saved exports before updating. No data is sent to an AI service.
+**Capture. Refine. Export.**
+
+ExtractFlow is a local-first Chrome extension designed to simplify web data extraction, research and spreadsheet automation.
+
+## Overview
+
+ExtractFlow eliminates repetitive manual copying and pasting by allowing users to extract, organise, clean and export structured information directly from websites.
+
+## Features
+
+- Intelligent HTML table detection
+- Selected text extraction
+- Persistent research workspaces
+- Editable spreadsheet previews
+- Automatic duplicate removal
+- Footnote and whitespace cleaning
+- Custom column selection
+- Rule-based natural language commands
+- CSV and native Excel exports
+- Automatic spreadsheet formatting
+- Source URL tracking
+- Local data processing
+
+## Technology Stack
+
+- JavaScript
+- HTML5
+- CSS3
+- Chrome Extension Manifest V3
+- Chrome Storage API
+- Chrome Scripting API
+- Chrome Side Panel API
+- Office Open XML (XLSX)
+
+## Installation
+
+1. Download or clone the repository.
+2. Open Google Chrome.
+3. Navigate to `chrome://extensions/`.
+4. Enable Developer Mode.
+5. Select Load unpacked.
+6. Select the ExtractFlow directory containing manifest.json.
+7. Pin the extension to the Chrome toolbar.
+
+## Privacy
+
+ExtractFlow's core functionality processes and stores information locally in the user's browser. No mandatory account or cloud AI service is required.
+
+## Development Roadmap
+
+- [x] Website data extraction
+- [x] Intelligent table detection
+- [x] Research workspaces
+- [x] Data cleaning
+- [x] Native Excel export
+- [x] Brand identity
+- [ ] On-device AI integration
+- [ ] Natural language data analysis
+- [ ] PDF extraction
+- [ ] Screenshot OCR
+- [ ] Cross-website comparison
+- [ ] Reusable automation workflows
+- [ ] Chrome Web Store publication
+
+## Project Status
+
+Version 1.0.1 Beta — under active development and testing.
+
+## License
+
+All rights reserved. Unauthorised redistribution or commercial use is not permitted.
